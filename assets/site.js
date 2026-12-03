@@ -1,6 +1,6 @@
 /* Correo y WhatsApp pendientes de confirmación. REDSEG_WA: solo dígitos, con indicativo. */
-const REDSEG_MAIL = "comercial@redseg.com";
-const REDSEG_WA = "";
+const REDSEG_MAIL = "comercial@gruposeruma.com";
+const REDSEG_WA = "573246277103";
 const WA_HREF = REDSEG_WA ? "https://wa.me/" + REDSEG_WA : "https://wa.me/";
 
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
@@ -670,7 +670,7 @@ syncMode();
       body = '<h3 id="q-title" tabindex="-1">Tu esquema sugerido</h3><p class="q-summary">' + esc(scheme(answers)) + "</p>" +
         '<div class="q-actions"><a class="btn" id="q-wa" data-send target="_blank" rel="noopener" href="' + esc(waHref(text)) + '">Enviar por WhatsApp</a>' +
         '<a class="btn q-back" id="q-mail" data-send href="' + esc("mailto:" + REDSEG_MAIL + "?subject=" + encodeURIComponent("Cotización REDSEG") + "&body=" + encodeURIComponent(text)) + '">Enviar por correo</a></div>' +
-        '<p class="q-note">[CONFIRMAR número de REDSEG]. El correo de destino sigue en confirmación: ' + esc(REDSEG_MAIL) + ".</p>" +
+        '<p class="q-note">También puede escribir a ' + esc(REDSEG_MAIL) + ".</p>" +
         '<div class="q-nav"><button type="button" class="btn q-back" data-back>Atrás</button></div>';
     } else {
       body = '<h3 id="q-title" tabindex="-1">' + esc(step.ask) + "</h3>";
